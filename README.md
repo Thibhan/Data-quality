@@ -1,6 +1,5 @@
 # Qualité de données – Dataset NYC Taxi
 
-Projet de **Qualité de données** réalisé en **M2** – Master Informatique : Données, Connaissances et Intelligences (Université Paris Cité, UFR Maths-Info, 2025-2026).
 
 **Étudiants :** Achiahame Joseph HOULAPE, Thibhan Ponnampalam
 
@@ -27,7 +26,6 @@ La qualité est analysée sous l'angle du *fitness for use*, selon deux scénari
 | `Data_Quality_Assessment_Groupe8.ipynb` | Évaluation du dataset corrompu du groupe 8 (`dataset_with_errors_groupe8.csv`) |
 | `Data-Quality_Improvement_nyc.ipynb` | Nettoyage de notre dataset (correction des dates, validation géographique via les frontières des boroughs, etc.) |
 | `Data-Quality_Improvement_groupe8.ipynb` | Nettoyage du dataset du groupe 8 |
-| `images/` | Captures utilisées dans le README et le rapport |
 | `rapport.tex` | Rapport final (LaTeX) |
 | `injection_erreurs.tex` | Document décrivant les erreurs injectées (LaTeX) |
 
@@ -57,20 +55,6 @@ Colonnes : `pickup_datetime`, `dropoff_datetime`, `pickup_latitude`, `pickup_lon
 - **Accuracy** : montants, distances, nombre de passagers (1 à 5), format des dates, coordonnées dans la zone de New York
 - **Consistency** : ordre des dates, durée positive, cohérence tarif/distance, doublons, durées anormalement longues
 - **Timeliness** : absence de dates futures, dates dans la période attendue
-
-## Aperçu des résultats
-
-### Complétude (Completeness)
-
-Les colonnes `payment_type`, `passenger_count`, `fare_amount` et `trip_distance_miles` présentent des valeurs manquantes (taux de complétude entre 96,9 % et 98,5 %). Les autres colonnes sont complètes à 100 %.
-
-![Résultats valeurs manquantes](images/Resultat_valeurs_manquantes.png)
-
-### Cohérence géographique
-
-Validation des points de prise en charge (`pickup`) par rapport aux frontières des boroughs de New York. Les points valides sont en bleu, les points hors zone sont signalés comme erreurs.
-
-![Carte de validation des coordonnées](images/carte_validation_coordonnees.png)
 
 ## Méthodes d'amélioration appliquées
 
